@@ -1,0 +1,3 @@
+# Remotes: black theme. Launch with: alacritty --config-file ~/.config/alacritty/remote.toml
+[general]
+import = ["~/.config/alacritty/common.toml", "~/.config/alacritty/themes/black.toml"]

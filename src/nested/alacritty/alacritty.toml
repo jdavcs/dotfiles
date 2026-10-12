@@ -1,0 +1,3 @@
+# Default: local editing (Solarized Dark)
+[general]
+import = ["~/.config/alacritty/common.toml", "~/.config/alacritty/themes/solarized.toml"]

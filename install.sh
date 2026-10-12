@@ -53,6 +53,15 @@ process_nested() {
 		ln -sfv "$dotfiles_src/nested/vscode/settings.json" "$HOME/.config/Code/User/sessings.json"
 		ln -sfv "$dotfiles_src/nested/vscode/keybindings.json" "$HOME/.config/Code/User/keybindings.json"
 	fi
+
+	if command -v alacritty > /dev/null; then
+		# Link the whole directory; do not override an existing directory
+		if [[ -d "$HOME/.config/alacritty" && ! -L "$HOME/.config/alacritty" ]]; then
+			echo "Skip: $HOME/.config/alacritty is a directory (move it first)"
+		else
+			ln -sfnv "$dotfiles_src/nested/alacritty" "$HOME/.config/alacritty"
+		fi
+	fi
 }
 
 process_dotprofile() {

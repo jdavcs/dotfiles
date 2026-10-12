@@ -1,0 +1,17 @@
+[font]
+size = 11.0
+normal = { family = "DejaVu Sans Mono", style = "Book" }
+bold   = { family = "DejaVu Sans Mono", style = "Book" }   # mimics allow-bold=false
+
+[colors]
+draw_bold_text_with_bright_colors = false
+
+[cursor]
+style = { shape = "Block", blinking = "Off" }
+
+[scrolling]
+history = 100000
+
+[window]
+title = "/home/john"
+dimensions = { columns = 80, lines = 24 }

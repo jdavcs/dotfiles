@@ -10,6 +10,8 @@ may break things in a different context.
 ### What the script does
 - Creates symlinks in `$HOME` to files in `src/`.
 - Files in `nested` are linked to only if corresponding directory exists in `$HOME`.
+- `nested/alacritty` is linked as a whole directory to `~/.config/alacritty` if alacritty is
+  installed (skipped if `~/.config/alacritty` is an existing directory).
 - Existing symlinks are overridden.
 
 ### Handling of .bashrc
